@@ -25,4 +25,6 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Scrape tables and print total sum - 23f1002944@ds.study.iitm.ac.in
-        run: node scrape.js
+        run: |
+          echo "Run by 23f1002944@ds.study.iitm.ac.in"
+          node scrape.js
